@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenClaw Agent</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1a1a1a; --bg:#fff; --mut:#5a5a5a; --line:#e3e3e3; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8e8e8; --bg:#131313; --mut:#9a9a9a; --line:#2c2c2c; } }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  main { max-width:38rem; margin:0 auto; padding:4rem 16px; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; letter-spacing:-.01em; }
+  .sub { color:var(--mut); margin:0 0 2rem; }
+  h2 { font-size:1rem; margin:2rem 0 .5rem; }
+  ul { padding-left:1.1rem; }
+  footer { margin-top:3rem; padding-top:1.25rem; border-top:1px solid var(--line);
+           color:var(--mut); font-size:.875rem; }
+  a { color:inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>OpenClaw Agent</h1>
+  <p class="sub">A personal automation tool used by its author.</p>
+
+  <p>OpenClaw Agent is a private, single-user utility that automates personal
+  file and data management tasks. It is not a commercial product and is not
+  offered to the public.</p>
+
+  <h2>Google account access</h2>
+  <p>The app uses the Google Drive API to read and write files in the author's
+  own Google Drive, acting only on that account and only at the author's
+  direction. Specifically, it:</p>
+  <ul>
+    <li>uploads and downloads versioned data files to a single folder in the author's Drive;</li>
+    <li>lists and checks files in that folder to determine what needs syncing.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Questions: <a href="mailto:osei.bonsu@gmail.com">osei.bonsu@gmail.com</a></p>
+
+  <footer>
+    <a href="./privacy.html">Privacy Policy</a> &middot;
+    <a href="./terms.html">Terms of Service</a>
+  </footer>
+</main>
+</body>
+</html>
